@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitStats | Premium Search</title>
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Link to CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">Git<span>Stats</span></div>
+            <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+        </header>
+
+        <div class="search-area">
+            <div class="input-group">
+                <i class="fas fa-search"></i>
+                <input type="text" id="username-input" placeholder="Enter username..." autocomplete="off">
+            </div>
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div id="loader" class="loader hidden"></div>
+        <div id="error-box" class="error hidden">User not found</div>
+        
+        <div id="placeholder" class="placeholder-text">
+            <i class="fab fa-github"></i>
+            <p>Search for a developer to see their profile</p>
+        </div>
+
+        <main id="main-content" class="hidden"></main>
+    </div>
+
+    <!-- Link to JS File -->
+    <script src="script.js"></script>
+</body>
+</html>
